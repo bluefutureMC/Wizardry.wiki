@@ -1,4 +1,3 @@
-# Getting started
 The first thing you need to become a wizard is a wand.
 
 This is the wand's crafting recipe:
