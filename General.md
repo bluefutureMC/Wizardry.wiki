@@ -1,7 +1,3 @@
-# What is Wizardry?
-"Wizardry" is a 1.13 datapack created by Blue_future (a.k.a CommandIL).
-It is a magic based datapack that is designed to improve your survival experience without using any mods.
-
 # Getting started
 The first thing you need to become a wizard is a wand.
 
