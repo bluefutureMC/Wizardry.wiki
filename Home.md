@@ -18,7 +18,9 @@ It is a magic based datapack that is designed to improve your survival experienc
 CommandIL a.k.a Blue_future:
 
 [Youtube (Hebrew)](https://www.youtube.com/channel/UCMp6whyTx51icBFK1o8oiQA)
+
 [Youtube (English)](https://www.youtube.com/channel/UCyVnHq402-54iyYige-dUiQ)
+
 [Twitter](https://twitter.com/CommandIL)
 
 ## Beta Testers
